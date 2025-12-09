@@ -1,0 +1,430 @@
+/* --------------------------
+   DESIGN FUTURISTA / PRO
+--------------------------- */
+
+/* Importa a fonte Montserrat (moderno) e Playfair Display (elegante) */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Playfair+Display:wght@700&display=swap');
+
+/* Reset Básico */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Variáveis para cores (Elegância e Modernidade) */
+:root {
+    --bg-dark: #121212; /* Fundo principal (quase preto) */
+    --text-light: #E0E0E0; /* Cor do texto claro */
+    --accent-gold: #B8860B; /* Ouro/Bronze para destaque (Elegância) */
+    --accent-gold-hover: #D4AF37; /* Ouro mais claro para hover */
+    --secondary-dark: #202020; /* Fundo de seção secundário */
+    --font-primary: 'Montserrat', sans-serif;
+    --font-secondary: 'Playfair Display', serif; /* Fonte sofisticada para títulos */
+}
+
+body {
+    font-family: var(--font-primary);
+    background: var(--bg-dark);
+    color: var(--text-light);
+    line-height: 1.6;
+    scroll-behavior: smooth;
+}
+
+.wrap {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Títulos de Impacto */
+h1, h2 {
+    font-family: var(--font-secondary);
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+h1 { font-size: 3.5rem; }
+h2 { font-size: 2.5rem; text-align: center; margin-bottom: 3rem; }
+
+/* Destaque em negrito nos títulos */
+h1 strong, h2 strong {
+    color: var(--accent-gold);
+}
+
+/* Botões */
+.btn {
+    display: inline-block;
+    padding: 1rem 2.5rem;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background-color 0.3s, color 0.3s;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-main {
+    background-color: var(--accent-gold);
+    color: var(--bg-dark);
+}
+
+.btn-main:hover {
+    background-color: var(--accent-gold-hover);
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: var(--text-light);
+    border: 2px solid var(--text-light);
+}
+
+.btn-secondary:hover {
+    background-color: var(--accent-gold);
+    color: var(--bg-dark);
+    border-color: var(--accent-gold);
+}
+
+/* --------------------------
+   1. HEADER / NAVEGAÇÃO
+--------------------------- */
+
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 5%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(18, 18, 18, 0.95);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+.logo {
+    font-family: var(--font-secondary);
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--accent-gold);
+    text-decoration: none;
+}
+
+.logo-strong {
+    color: var(--text-light);
+}
+
+.main-nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.main-nav a {
+    text-decoration: none;
+    color: var(--text-light);
+    font-weight: 400;
+    transition: color 0.3s;
+    position: relative;
+    padding: 0.5rem 0;
+}
+
+.main-nav a:hover, .main-nav a.active {
+    color: var(--accent-gold-hover);
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.hamburger {
+    display: none; /* Escondido em desktop */
+}
+
+/* --------------------------
+   2. SEÇÃO DE HERO (INÍCIO)
+--------------------------- */
+
+.hero-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    min-height: 80vh;
+    padding: 0 5%;
+    background-color: var(--bg-dark);
+}
+
+.hero-content {
+    max-width: 550px;
+    padding-right: 40px;
+}
+
+.hero-content h1 {
+    margin-bottom: 1rem;
+    font-size: 3rem;
+}
+
+.hero-content .subtitle {
+    font-size: 1.2rem;
+    color: var(--text-light);
+    margin-bottom: 2rem;
+}
+
+.hero-cta {
+    display: flex;
+    gap: 15px;
+}
+
+.hero-media {
+    overflow: hidden;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-media img {
+    width: 100%;
+    max-height: 600px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+/* --------------------------
+   3. SEÇÃO DE SERVIÇOS
+--------------------------- */
+
+.services-section {
+    padding: 5rem 0;
+    background-color: var(--secondary-dark);
+}
+
+.service-grid {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.service-card {
+    background-color: var(--bg-dark);
+    padding: 30px;
+    border-radius: 8px;
+    max-width: 350px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+    transition: transform 0.3s, box-shadow 0.3s;
+    border-top: 4px solid var(--accent-gold);
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.6);
+}
+
+.service-card h3 {
+    font-family: var(--font-primary);
+    font-weight: 600;
+    color: var(--accent-gold-hover);
+    margin-top: 1rem;
+    margin-bottom: 0.5rem;
+}
+
+.service-card .icon {
+    font-size: 3rem;
+    display: block;
+    margin-bottom: 10px;
+}
+
+/* --------------------------
+   4. SEÇÃO DE DESTAQUE (HIGHLIGHT)
+--------------------------- */
+
+.highlight-section {
+    /* Adicionar a imagem de fundo em background: url('assets/seu-background.jpg'); */
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('placeholder-background.jpg');
+    background-size: cover;
+    background-position: center;
+    padding: 6rem 0;
+    text-align: center;
+    color: white;
+}
+
+.highlight-section blockquote {
+    border: none;
+    margin: 0;
+    padding: 0;
+}
+
+.highlight-section h3 {
+    font-size: 2.2rem;
+    font-family: var(--font-secondary);
+    font-style: italic;
+    max-width: 800px;
+    margin: 0 auto 1rem;
+    border-left: 5px solid var(--accent-gold);
+    padding-left: 20px;
+    line-height: 1.4;
+    text-align: left;
+}
+
+.testimonial-author {
+    font-weight: 600;
+    color: var(--accent-gold);
+    display: block;
+    text-align: left;
+    margin-left: 25px;
+}
+
+/* --------------------------
+   5. SEÇÃO A EQUIPE
+--------------------------- */
+
+.team-section {
+    padding: 0;
+    background-color: var(--bg-dark);
+}
+
+/* Estilos de fundo estão sendo aplicados inline no HTML (background-size: contain) */
+
+.team-cards-info {
+    display: flex;
+    justify-content: center;
+    gap: 1px;
+    background-color: var(--secondary-dark);
+    padding: 2rem 5%;
+    transform: translateY(-1px);
+    position: relative;
+    z-index: 5;
+    border-top: 1px solid #333;
+}
+
+.team-card {
+    background-color: var(--secondary-dark);
+    padding: 20px 30px;
+    text-align: left;
+    border-left: 1px solid #333;
+    flex-grow: 1;
+    max-width: 250px;
+}
+
+.team-card:first-child {
+    border-left: none;
+}
+
+.team-card h3 {
+    font-family: var(--font-primary);
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: var(--accent-gold-hover);
+    margin-bottom: 5px;
+}
+
+.team-card p {
+    font-size: 0.9rem;
+    color: var(--text-light);
+}
+
+
+/* --------------------------
+   6. SEÇÃO GALERIA
+--------------------------- */
+
+.gallery-section {
+    padding: 5rem 0;
+    background-color: var(--bg-dark);
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+    gap: 15px;
+}
+
+.gallery-item {
+    overflow: hidden;
+    border-radius: 5px;
+    position: relative;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+    cursor: zoom-in;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Padrão para corte, ideal para fotos de corte e ambiente */
+    display: block;
+    transition: transform 0.4s ease-in-out;
+}
+
+/* Efeito de Zoom Sutil ao passar o mouse */
+.gallery-item:hover img {
+    transform: scale(1.05); 
+    opacity: 0.8;
+}
+
+/* Regra para destacar (ocupar mais espaço) */
+.gallery-item.span-2 {
+    grid-column: span 2;
+    grid-row: span 2;
+}
+
+/* AJUSTE PARA FOTO SEM CORTE: Override para a foto da equipe */
+.gallery-item.full-fit img {
+    object-fit: contain; /* Garante que a imagem caiba por completo, sem cortes */
+    background-color: var(--secondary-dark); /* Adiciona um fundo para a área vazia */
+}
+
+/* --------------------------
+   7. RODAPÉ
+--------------------------- */
+
+.main-footer {
+    background-color: var(--bg-dark);
+    padding: 3rem 5% 1rem;
+    border-top: 1px solid var(--secondary-dark);
+}
+
+.footer-grid {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-bottom: 2rem;
+}
+
+.footer-content h4 {
+    color: var(--accent-gold);
+    margin-bottom: 1rem;
+    font-weight: 700;
+}
+
+.footer-info p, .footer-links p {
+    margin-bottom: 0.5rem;
+    font-size: 0.95rem;
+}
+
+.footer-social a.social-icon-link {
+    /* O ícone é a tag <i> dentro deste link */
+    color: var(--text-light);
+    font-size: 1.5rem;
+    margin-right: 15px;
+    transition: color 0.3s;
+    text-decoration: none;
+}
+
+.footer-social a.social-icon-link:hover {
+    color: var(--accent-gold-hover);
+}
+
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid var(--secondary-dark);
+    padding-top: 1rem;
+    font-size: 0.8rem;
+    color: #666;
+}

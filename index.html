@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dom Navalhete | Barbearia Premium</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="main-header" id="top">
+    <a href="#home" class="logo">Dom <span class="logo-strong">Navalhete</span></a>
+
+    <nav class="main-nav" id="mainNav" aria-label="Menu principal">
+      <ul>
+        <li><a href="#home" class="active">Início</a></li>
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#equipe">A Equipe</a></li>
+        <li><a href="#galeria">Galeria</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <a href="https://sites.appbarber.com.br/domnavalhete-bzz0" target="_blank" rel="noopener" class="btn btn-main">Agendar</a>
+      <button id="menuToggle" class="hamburger" aria-label="Abrir menu">☰</button>
+    </div>
+  </header>
+
+  <section id="home" class="hero-section">
+    <div class="hero-content">
+      <h1><strong>Tradição</strong> que encontra a <strong>Precisão</strong></h1>
+      <p class="subtitle">Elegância e profissionalismo em cada detalhe. Seu estilo, elevado ao máximo.</p>
+      <div class="hero-cta">
+        <a class="btn btn-main" href="https://sites.appbarber.com.br/domnavalhete-bzz0" target="_blank" rel="noopener">Agende seu Horário Premium</a>
+        <a class="btn btn-secondary" href="#servicos">Conheça os Serviços</a>
+      </div>
+    </div>
+
+    <div class="hero-media">
+      <img src="equipe.jpg" alt="Barbeiro profissional fazendo um corte com navalhete" loading="lazy">
+    </div>
+  </section>
+
+  <section id="servicos" class="services-section">
+    <div class="wrap">
+      <h2>Serviços</h2>
+      <div class="service-grid">
+        <article class="service-card" aria-labelledby="srv1">
+          <div class="icon">✂️</div>
+          <h3 id="srv1">Assinaturas</h3>
+          <p>Assinaturas de corte e barba ilimitados.</p>
+        </article>
+
+        <article class="service-card" aria-labelledby="srv2">
+          <div class="icon">🔥</div>
+          <h3 id="srv2">Serviços Completos</h3>
+          <p>Cabelo, Barba, Hidratacao, Limpeza de pele, pezinho, Sobrancelha, Raspagem Maquina .</p>
+        </article>
+
+        <article class="service-card" aria-labelledby="srv3">
+          <div class="icon">👑</div>
+          <h3 id="srv3">Barba de qualidade</h3>
+          <p>Barboterapia, Barba Express.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="highlight-section" aria-hidden="false">
+    <div class="wrap">
+      <blockquote>
+        <h3>“Dom Navalhete é o único lugar que confio para manter minha barba impecável.”</h3>
+        <cite class="testimonial-author">— Cliente Assinante</cite>
+      </blockquote>
+    </div>
+  </section>
+
+  <section id="equipe" class="team-section">
+    <div class="team-hero" style="
+        background-image: url('assets/equipe.jpg');
+        background-size: contain; 
+        background-repeat: no-repeat;
+        background-position: center bottom;
+        height: 500px;
+        position: relative;">
+        
+        <div class="team-overlay" style="
+            background: rgba(0,0,0,0.55);
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;">
+            
+            <div class="team-content" style="text-align: center; color: #fff;">
+                <span class="team-slogan-number" style="
+                    font-size: 60px; 
+                    font-weight: 700;
+                    display: block;
+                "></span>
+
+                <h2>Conheça Nossa</h2>
+                <h1 style="font-size: 48px; font-weight: 700;">
+                    Equipe de <strong>Especialistas</strong>
+                </h1>
+
+                <p>Profissionais prontos para o seu estilo.</p>
+                <p class="small-text">Em cada detalhe, a qualidade encontra a atenção ao seu estilo.</p>
+
+                <a href="https://sites.appbarber.com.br/domnavalhete-bzz0" 
+                   target="_blank" 
+                   class="btn btn-main btn-team"
+                   style="
+                       background: #c59d5f;
+                       padding: 10px 25px;
+                       border-radius: 5px;
+                       text-decoration: none;
+                       color: #fff;
+                       font-weight: 600;">
+                    AGENDE AGORA
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="team-cards-info">
+        <div class="team-card">
+            <span class="card-number"></span>
+            <h3>Ruan Felipe</h3>
+            <p>Especialista em visagismo</p>
+        </div>
+        <div class="team-card">
+            <span class="card-number"></span>
+            <h3>Paulo/nenê</h3>
+            <p>Aperfeiçoamento e agilidade</p>
+        </div>
+        <div class="team-card">
+            <span class="card-number"></span>
+            <h3>Victor Batelli</h3>
+            <p>Exelencia na tesoura</p>
+        </div>
+        <div class="team-card">
+            <span class="card-number"></span>
+            <h3>Vinícius</h3>
+            <p>Estilo e qualidade</p>
+        </div>
+    </div>
+</section>
+
+  <section id="galeria" class="gallery-section">
+    <div class="wrap">
+      <h2>Galeria</h2>
+      <div class="gallery-grid">
+        
+        <div class="gallery-item span-2 full-fit">
+          <img src="equipe.jpg" alt="Equipe de Especialistas Dom Navalhete" loading="lazy">
+        </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="main-footer" id="contato">
+    <div class="wrap footer-grid">
+      <div class="footer-info">
+        <h4>Dom Navalhete</h4>
+        <p>Av Santa Isabel, N1030 - Barão Geraldo, Campinas/SP</p>
+        <p>Telefone: (19) 98838-5775</p>
+        <p>Email: contato@domnavalhete.com</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Horário</h4>
+        <p>Seg a Qua: 09h – 20h</p>
+        <p>Qui e Sex: 09h – 21h</p>
+        <p>Sáb: 08h – 17h</p>
+      </div>
+
+      <div class="footer-social">
+        <h4>Siga-nos</h4>
+        <a class="social-icon-link" href="https://www.instagram.com/domnavalhete?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener" aria-label="Instagram">
+            <i class="fa-brands fa-instagram"></i>
+        </a>
+        
+        <a class="social-icon-link" href="https://wa.me/5519988385775" target="_blank" rel="noopener" aria-label="WhatsApp">
+            <i class="fa-brands fa-whatsapp"></i>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2025 Dom Navalhete. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
